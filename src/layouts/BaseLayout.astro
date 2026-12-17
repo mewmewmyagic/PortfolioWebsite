@@ -1,0 +1,49 @@
+---
+import '../styles/style.css';
+const { title } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{title}</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="logo" href="/">Chihiro</a>
+
+            <div class="header_buttons">
+                <a class="header_button" href="/projects">
+                    <img class="header_button_icon" src="/icons/curly_brackets.svg" alt="">
+                    <div class="header_button_text">Projects</div>
+                </a>
+                <a class="header_button" href="/blogs">
+                    <img class="header_button_icon" src="/icons/blog.svg">
+                    <div class="header_button_text">Blogs</div>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <slot />
+    </main>
+
+    <footer>
+        <nav>
+            <p>&copy; 2026 Chihiro. All rights reserved.</p>
+
+            <div class="contact_buttons">
+                <a href="https://www.youtube.com/channel/UCakIuQdK2i-pgQra1nqXG6Q" target="_blank">
+                    <img class="contact_button" src="/icons/youtube_logo.svg" alt="YouTube">
+                </a>
+                <a href="https://github.com/mewmewmyagic" target="_blank">
+                    <img class="contact_button" src="/icons/github_logo.svg" alt="GitHub">
+                </a>
+            </div>
+        </nav>
+    </footer>
+</body>
+</html>

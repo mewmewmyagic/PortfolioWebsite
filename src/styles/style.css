@@ -16,7 +16,7 @@ body {
 
     background-color: #d0baa9;
     color: white;
-    font-family: Arial, sans-serif;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;;
 }
 
 /* =========================
@@ -27,6 +27,10 @@ header {
     width: 100%;
     background-color: #37364e;
     padding: 10px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
 }
 
 nav {
@@ -40,7 +44,9 @@ nav {
 /* Logo */
 
 .logo {
-    font-family: 'Monoton', sans-serif;
+    font-family: 'Archivo Black';
+    src: url('src/fonts/ArchivoBlack-Regular.ttf') format('truetype');
+    font-weight: 400;
     font-size: 35px;
 
     color: #6aae9d;
@@ -93,26 +99,28 @@ nav {
 
 main {
     flex: 1;
-    text-align: center;
+    text-align: center  ;
 }
 
 main h1 {
     font-size: 40px;
+    margin: 10px 0;
 }
 
 p {
     color: white;
-    font-size: 14px;
+    font-size: 18px;
+    margin: 8px 0;
 }
 
-/* Pages */
 
-.page {
-    display: none;
-}
-
-.page.active {
-    display: block;
+.about_me_container {
+    margin-left: 10%;
+    margin-top: 7.5%;
+    margin-right: auto;
+    text-align: justify; 
+    width: fit-content;
+    max-width: 600px;
 }
 
 /* Buttons */
@@ -132,6 +140,7 @@ button {
 footer {
     text-align: left;
     padding: 10px 20px;
+    margin-top: 100px;
 }
 
 .contact_buttons {
