@@ -11,19 +11,20 @@ camera.position.setZ(30);
 const renderer = new THREE.WebGLRenderer({ canvas, alpha: true });
 renderer.setPixelRatio(window.devicePixelRatio);
 
-const texture = new THREE.TextureLoader().load('/images/hmm_nothing_here.png');
+const texture = new THREE.TextureLoader().load('/images/hmm_nothing_here.png', () => {
+	scene.add(cube);
+});
 texture.colorSpace = THREE.SRGBColorSpace;
 
 const cube = new THREE.Mesh(
 	new THREE.BoxGeometry(20, 20, 20),
 	new THREE.MeshBasicMaterial({ map: texture })
 );
-scene.add(cube);
 
 function resize() {
 	const w = canvas.clientWidth;
 	const h = canvas.clientHeight;
-	renderer.setSize(w, h, false); // false = keep the CSS size
+	renderer.setSize(w, h, true);
 	camera.aspect = w / h;
 	camera.updateProjectionMatrix();
 }
