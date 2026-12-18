@@ -2,6 +2,7 @@
 import Base from '../layouts/BaseLayout.astro';
 ---
 <Base title="Homepage">
+	<script src="../scripts/cube_script.js"></script>
 	<div class="about_page">
 		<div class="about_me_container">
 			<h1 class="about_page_title">About Me</h1>
@@ -11,9 +12,6 @@ import Base from '../layouts/BaseLayout.astro';
 				due to a bigboxSWE video. Very compelling description I know muehehe
 			</p>
 		</div>
-		<div class="gif_container">
-			<img src="/images/3dgif.gif">
-		</div>
+		<canvas id="bg"></canvas>
 	</div>
-	
 </Base>

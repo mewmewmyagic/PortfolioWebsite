@@ -141,7 +141,16 @@ p {
 
 .gif_container {
     align-self: flex-end;      
-}   
+}
+
+canvas#bg {
+    align-self: flex-end;
+	width: 40vw;
+	max-width: 400px;
+	aspect-ratio: 4 / 3;
+	height: auto;
+}
+
 
 .middle_section {
     display: flex;
