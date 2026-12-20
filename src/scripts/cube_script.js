@@ -2,13 +2,16 @@ import '../styles/style.css';
 import * as THREE from 'three';
 
 const canvas = document.querySelector('#bg');
+const width = 400;
+const height = 300;
 const timer = new THREE.Timer();
 
 const scene = new THREE.Scene();
-const camera = new THREE.PerspectiveCamera(75, 4 / 3, 0.1, 1000);
+const camera = new THREE.PerspectiveCamera(75, width/height, 0.1, 1000);
 camera.position.setZ(30);
 
 const renderer = new THREE.WebGLRenderer({ canvas, alpha: true });
+renderer.setSize(width, height)
 renderer.setPixelRatio(window.devicePixelRatio);
 
 const texture = new THREE.TextureLoader().load('/images/hmm_nothing_here.png', () => {
@@ -21,15 +24,6 @@ const cube = new THREE.Mesh(
 	new THREE.MeshBasicMaterial({ map: texture })
 );
 
-function resize() {
-	const w = canvas.clientWidth;
-	const h = canvas.clientHeight;
-	renderer.setSize(w, h, true);
-	camera.aspect = w / h;
-	camera.updateProjectionMatrix();
-}
-resize();
-new ResizeObserver(resize).observe(canvas);
 
 function animate() {
 	requestAnimationFrame(animate);

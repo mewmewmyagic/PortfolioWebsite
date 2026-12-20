@@ -32,9 +32,8 @@ const { title } = Astro.props;
     </main>
 
     <footer>
-        <nav>
-            <p>&copy; 2026 Chihiro. All rights reserved.</p>
-
+        <div class ="footer_top">
+            <p><strong>© 2026 Chihrq. All rights reserved.</strong></p>
             <div class="contact_buttons">
                 <a href="https://www.youtube.com/channel/UCakIuQdK2i-pgQra1nqXG6Q" target="_blank">
                     <img class="contact_button" src="/icons/youtube_logo.svg" alt="YouTube">
@@ -45,9 +44,20 @@ const { title } = Astro.props;
                 <a href="https://discord.com/users/1513860782843105347" target="_blank">
                     <img class="contact_button" src="/icons/discord_logo.svg" alt="Discord">
                 </a>
-                
             </div>
-        </nav>
+        </div>
+
+        <div class="footer_bottom">
+            <h3>Contact
+                <ul>
+                    <li>
+                        Email: stefandesmonda@gmail.com
+                    </li>
+                </ul>
+            </h3>
+            <p>Something</p>
+            <p>Something 2</p>
+        </div>
     </footer>
 </body>
 </html>

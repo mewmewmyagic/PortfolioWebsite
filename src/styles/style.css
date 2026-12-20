@@ -8,15 +8,13 @@
 }
 
 body {
+    min-width: min-content;
     margin: 0;
-    min-height: 100vh;
-
     display: flex;
     flex-direction: column;
 
     background-color: #d0baa9;
     color: white;
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;;
 }
 
 /* =========================
@@ -117,7 +115,7 @@ p {
     font-size: 18px;
 }
 
-.about_page_title {
+.about_me_content {
     margin: 0;
 }
 
@@ -125,7 +123,7 @@ p {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    margin: 7.5%;
+    margin: 7.5% 10%;
 }
 
 .about_me_container {
@@ -140,11 +138,7 @@ p {
 
 canvas#bg {
     align-self: flex-end;
-    justify-self: flex-end;
-	width: 40vw;
-	max-width: 300px;
-	aspect-ratio: 1;
-	height: auto;
+    margin-top: 6em;
 }
 
 
@@ -184,24 +178,26 @@ canvas#bg {
 
 }
 
-/* Buttons */
-
-button {
-    padding: 12px 24px;
-    background-color: #444444;
-    color: white;
-    border: none;
-    cursor: pointer;
-}
-
 /* =========================
    FOOTER
 ========================= */
 
 footer {
-    text-align: left;
-    padding: 10px 20px;
-    margin-top: 10px;
+    margin-top: 4em;
+    background-color: #9e8e91;
+    padding: 3em;
+    padding-left: 18%;
+    padding-right: 18%;
+    
+}
+
+.footer_top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1em;
+    border-bottom: 1px solid white;
+    gap: 25px;
 }
 
 .contact_buttons {
@@ -216,6 +212,24 @@ footer {
     color: white;
 }
 
+.footer_bottom {
+    padding-top: 1em;
+    font-weight: 400;
+    display: flex;
+    justify-content: space-between;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    font-size: 12px;
+    font-weight: 100;
+    margin: 5px 0;
+}
 /* =========================
    MOBILE
 ========================= */
@@ -240,6 +254,11 @@ footer {
     .header_button {
         font-size: 13px;
         padding: 8px 5px;
+    }
+
+    canvas#bg {
+        align-self: center;
+        margin-top: 6em;
     }
 }
 
