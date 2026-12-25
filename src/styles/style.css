@@ -183,6 +183,7 @@ canvas#bg {
 ========================= */
 
 footer {
+    width: 100%;
     margin-top: 4em;
     background-color: #9e8e91;
     padding: 3em;
@@ -244,11 +245,11 @@ li {
     }
 
     .logo {
-        font-size: 22px;
+        font-size: 24px;
     }
 
     .header_buttons {
-        gap: 0;
+        gap: 2;
     }
 
     .header_button {
@@ -259,6 +260,17 @@ li {
     canvas#bg {
         align-self: center;
         margin-top: 6em;
+    }
+
+    .header_button_text {
+        font-size: 18;
+    }
+
+    .footer_bottom {
+        padding-top: 1em;
+        font-weight: 400;
+        display: flex;
+        flex-direction: column;
     }
 }
 
